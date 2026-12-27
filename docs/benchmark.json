@@ -1,0 +1,22 @@
+{
+ "pipeline_claims": 105,
+ "pipeline_median_seconds": 0.007,
+ "pipeline_seconds_per_claim": 0.0001,
+ "api_cost_usd_per_cycle": 0,
+ "manual_baseline": {
+  "status": "protocol_ready_not_yet_measured_by_human",
+  "protocol": "Fahad transcribes 10 published claims x 8 schema fields with stopwatch; compare seconds/claim vs pipeline below. No manual figure is claimed until that exercise is run.",
+  "seconds_per_claim": null,
+  "operator_agent_simulation": {
+   "operator": "operator-agent (AI), NOT a human",
+   "date": "2026-12-27",
+   "task": "transcribe first 10 rows of data/seed/published_rows.json x 8 fields into docs/manual-baseline-transcription.csv, typed field-by-field in-session",
+   "wall_seconds": 6.37,
+   "fields_total": 80,
+   "fields_exact": 75,
+   "mismatches": 5,
+   "mismatch_note": "all 5 are dropped Arabic commas in publisher/definition (CSV-delimiter avoidance); values/units/periods/URLs/dates all exact",
+   "validity": "generation speed of an AI agent, not typing or human transcription speed; must NOT be quoted as a manual/human baseline or speedup ratio"
+  }
+ }
+}

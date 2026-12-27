@@ -1,0 +1,7 @@
+period,source,basket,household_size,food_component_syp_new,full_basket_syp_new,minimum_wage_syp_new,daily_wage_unskilled_syp_new,food_days_of_work,full_days_of_work,coverage_full_pct,quality,source_url
+2025-01,WFP,MEB,5,15739,25209,2789,,,,11,verified,https://docs.wfp.org/api/documents/WFP-0000164668/download/
+2026-03,WFP,MEB,5,17353,26537,7500,630,27.5,42.1,28,verified,https://docs.wfp.org/api/documents/WFP-0000173594/download/
+2026-06,WFP,MEB,5,16825,26551,12560,,,,47,food_component_carryover_suspect,https://reliefweb.int/report/syrian-arab-republic/wfp-syria-monthly-market-price-bulletin-june-2026-issue-138
+2026-07,WFP,MEB,5,16825,26069,12560,974,17.3,26.8,48,food_component_carryover_suspect,https://docs.wfp.org/api/documents/WFP-0000175819/download/
+2026-09,WFP,MEB,5,,42575,12560,,,,,excluded_unexplained_break,https://docs.wfp.org/api/documents/WFP-0000176818/download/
+2026-10,JMMI,SMEB,6,17631,24500,,,,,,separate_basket_not_comparable,https://repository.impact-initiatives.org/document/impact/999e0d09/JMMI_WOS_October_2026_Final.pdf

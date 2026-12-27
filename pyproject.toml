@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bayyina"
+version = "2.0.0"
+description = "Evidence compiler for Syrian economic data: live collection, Arabic extraction, claim diagnostics, recorded human review"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

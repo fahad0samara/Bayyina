@@ -1,0 +1,455 @@
+{
+ "scpr-2026-08-ar.pdf": {
+  "url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+  "sha256": "cd1b8557ab935f0ecfb42624d2c69fedf5d660f17c9c06b9008605a199bc1a3b",
+  "bytes": 2039117,
+  "licence_note": "SCPR bulletin is CC BY-NC-ND 4.0: numeric facts + locators only below; every verbatim excerpt/label is withheld, not redistributed",
+  "claims_extracted": 28,
+  "by_status": {
+   "usable": 0,
+   "review": 28,
+   "rejected": 0
+  },
+  "sample": [
+   {
+    "label": "[withheld: verbatim source text, NC-ND]",
+    "value": 5.0,
+    "unit": "movements",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "publisher": "Syrian Center for Policy Research (SCPR)",
+    "source_url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+    "definition": "extracted figure as published in the source document; verbatim excerpt withheld (source licence), see field_provenance locators",
+    "confidence": "documented",
+    "published_date": "2026-08-01",
+    "scope": "",
+    "source_kind": "pdf",
+    "raw_excerpt": "",
+    "qualifier": "exact",
+    "flags": [
+     "glued_small_count_suspect_footnote"
+    ],
+    "status": "review",
+    "reasons": [
+     "glued_small_count_suspect_footnote"
+    ],
+    "field_provenance": {
+     "value": {
+      "locator": "p.4 line 125",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "unit": {
+      "locator": "p.4 line 125",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "qualifier": {
+      "locator": "p.4 line 125",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "period": {
+      "locator": "p.4 line 124",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "publisher": {
+      "locator": "line 11",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "published_date": {
+      "locator": "line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "source_url": {
+      "locator": "document origin",
+      "excerpt": "[withheld: NC-ND]"
+     }
+    },
+    "id": "5ce14b2e6418d66f"
+   },
+   {
+    "label": "[withheld: verbatim source text, NC-ND]",
+    "value": 2700000.0,
+    "unit": "tonnes",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "publisher": "Syrian Center for Policy Research (SCPR)",
+    "source_url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+    "definition": "extracted figure as published in the source document; verbatim excerpt withheld (source licence), see field_provenance locators",
+    "confidence": "documented",
+    "published_date": "2026-08-01",
+    "scope": "",
+    "source_kind": "pdf",
+    "raw_excerpt": "",
+    "qualifier": "exact",
+    "flags": [
+     "period_from_document_cover_unverified"
+    ],
+    "status": "review",
+    "reasons": [
+     "period_from_document_cover_unverified"
+    ],
+    "field_provenance": {
+     "value": {
+      "locator": "p.6 line 209",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "unit": {
+      "locator": "p.6 line 209",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "qualifier": {
+      "locator": "p.6 line 209",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "period": {
+      "locator": "p.1 line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "publisher": {
+      "locator": "line 11",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "published_date": {
+      "locator": "line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "source_url": {
+      "locator": "document origin",
+      "excerpt": "[withheld: NC-ND]"
+     }
+    },
+    "id": "58ff2da229b623b7"
+   },
+   {
+    "label": "[withheld: verbatim source text, NC-ND]",
+    "value": 2550000.0,
+    "unit": "tonnes",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "publisher": "Syrian Center for Policy Research (SCPR)",
+    "source_url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+    "definition": "extracted figure as published in the source document; verbatim excerpt withheld (source licence), see field_provenance locators",
+    "confidence": "documented",
+    "published_date": "2026-08-01",
+    "scope": "",
+    "source_kind": "pdf",
+    "raw_excerpt": "",
+    "qualifier": "at_least",
+    "flags": [
+     "period_from_document_cover_unverified"
+    ],
+    "status": "review",
+    "reasons": [
+     "period_from_document_cover_unverified"
+    ],
+    "field_provenance": {
+     "value": {
+      "locator": "p.6 line 211",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "unit": {
+      "locator": "p.6 line 211",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "qualifier": {
+      "locator": "p.6 line 211",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "period": {
+      "locator": "p.1 line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "publisher": {
+      "locator": "line 11",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "published_date": {
+      "locator": "line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "source_url": {
+      "locator": "document origin",
+      "excerpt": "[withheld: NC-ND]"
+     }
+    },
+    "id": "ca9c6803d5649a3d"
+   },
+   {
+    "label": "[withheld: verbatim source text, NC-ND]",
+    "value": 700000.0,
+    "unit": "tonnes",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "publisher": "Syrian Center for Policy Research (SCPR)",
+    "source_url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+    "definition": "extracted figure as published in the source document; verbatim excerpt withheld (source licence), see field_provenance locators",
+    "confidence": "documented",
+    "published_date": "2026-08-01",
+    "scope": "",
+    "source_kind": "pdf",
+    "raw_excerpt": "",
+    "qualifier": "exact",
+    "flags": [
+     "compound_number_component_suspect",
+     "cumulative_to_date_period_suspect"
+    ],
+    "status": "review",
+    "reasons": [
+     "compound_number_component_suspect",
+     "cumulative_to_date_period_suspect"
+    ],
+    "field_provenance": {
+     "value": {
+      "locator": "p.6 line 223",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "unit": {
+      "locator": "p.6 line 223",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "qualifier": {
+      "locator": "p.6 line 223",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "period": {
+      "locator": "p.6 line 223",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "publisher": {
+      "locator": "line 11",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "published_date": {
+      "locator": "line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "source_url": {
+      "locator": "document origin",
+      "excerpt": "[withheld: NC-ND]"
+     }
+    },
+    "id": "1bd13a34174abda3"
+   },
+   {
+    "label": "[withheld: verbatim source text, NC-ND]",
+    "value": 79500.0,
+    "unit": "tonnes",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "publisher": "Syrian Center for Policy Research (SCPR)",
+    "source_url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+    "definition": "extracted figure as published in the source document; verbatim excerpt withheld (source licence), see field_provenance locators",
+    "confidence": "documented",
+    "published_date": "2026-08-01",
+    "scope": "",
+    "source_kind": "pdf",
+    "raw_excerpt": "",
+    "qualifier": "approx",
+    "flags": [],
+    "status": "review",
+    "reasons": [
+     "qualifier_approx"
+    ],
+    "field_provenance": {
+     "value": {
+      "locator": "p.7 line 226",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "unit": {
+      "locator": "p.7 line 226",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "qualifier": {
+      "locator": "p.7 line 226",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "period": {
+      "locator": "p.6 line 223",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "publisher": {
+      "locator": "line 11",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "published_date": {
+      "locator": "line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "source_url": {
+      "locator": "document origin",
+      "excerpt": "[withheld: NC-ND]"
+     }
+    },
+    "id": "69311e36b86c612a"
+   },
+   {
+    "label": "[withheld: verbatim source text, NC-ND]",
+    "value": 69600.0,
+    "unit": "tonnes",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "publisher": "Syrian Center for Policy Research (SCPR)",
+    "source_url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+    "definition": "extracted figure as published in the source document; verbatim excerpt withheld (source licence), see field_provenance locators",
+    "confidence": "documented",
+    "published_date": "2026-08-01",
+    "scope": "",
+    "source_kind": "pdf",
+    "raw_excerpt": "",
+    "qualifier": "approx",
+    "flags": [],
+    "status": "review",
+    "reasons": [
+     "qualifier_approx"
+    ],
+    "field_provenance": {
+     "value": {
+      "locator": "p.7 line 226",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "unit": {
+      "locator": "p.7 line 226",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "qualifier": {
+      "locator": "p.7 line 226",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "period": {
+      "locator": "p.6 line 223",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "publisher": {
+      "locator": "line 11",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "published_date": {
+      "locator": "line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "source_url": {
+      "locator": "document origin",
+      "excerpt": "[withheld: NC-ND]"
+     }
+    },
+    "id": "399dfdf626ad5110"
+   },
+   {
+    "label": "[withheld: verbatim source text, NC-ND]",
+    "value": 79000.0,
+    "unit": "tonnes",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "publisher": "Syrian Center for Policy Research (SCPR)",
+    "source_url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+    "definition": "extracted figure as published in the source document; verbatim excerpt withheld (source licence), see field_provenance locators",
+    "confidence": "documented",
+    "published_date": "2026-08-01",
+    "scope": "",
+    "source_kind": "pdf",
+    "raw_excerpt": "",
+    "qualifier": "at_least",
+    "flags": [],
+    "status": "review",
+    "reasons": [
+     "qualifier_at_least"
+    ],
+    "field_provenance": {
+     "value": {
+      "locator": "p.7 line 261",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "unit": {
+      "locator": "p.7 line 261",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "qualifier": {
+      "locator": "p.7 line 261",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "period": {
+      "locator": "p.7 line 261",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "publisher": {
+      "locator": "line 11",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "published_date": {
+      "locator": "line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "source_url": {
+      "locator": "document origin",
+      "excerpt": "[withheld: NC-ND]"
+     }
+    },
+    "id": "cb773eff5b8a6543"
+   },
+   {
+    "label": "[withheld: verbatim source text, NC-ND]",
+    "value": 5.0,
+    "unit": "movements",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "publisher": "Syrian Center for Policy Research (SCPR)",
+    "source_url": "https://scpr-syria.org/wp-content/uploads/2026/11/Monthly-Bulletin-Issue-8-2026-AR-1.pdf",
+    "definition": "extracted figure as published in the source document; verbatim excerpt withheld (source licence), see field_provenance locators",
+    "confidence": "documented",
+    "published_date": "2026-08-01",
+    "scope": "",
+    "source_kind": "pdf",
+    "raw_excerpt": "",
+    "qualifier": "exact",
+    "flags": [
+     "glued_small_count_suspect_footnote"
+    ],
+    "status": "review",
+    "reasons": [
+     "glued_small_count_suspect_footnote"
+    ],
+    "field_provenance": {
+     "value": {
+      "locator": "p.18 line 742",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "unit": {
+      "locator": "p.18 line 742",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "qualifier": {
+      "locator": "p.18 line 742",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "period": {
+      "locator": "p.18 line 741",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "publisher": {
+      "locator": "line 11",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "published_date": {
+      "locator": "line 5",
+      "excerpt": "[withheld: NC-ND]"
+     },
+     "source_url": {
+      "locator": "document origin",
+      "excerpt": "[withheld: NC-ND]"
+     }
+    },
+    "id": "f46808260ebf22f0"
+   }
+  ]
+ },
+ "wfp-2026-07.pdf": {
+  "url": "https://docs.wfp.org/api/documents/WFP-0000175819/download/",
+  "ok": false,
+  "gap": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "image_ocr": {
+  "ok": false,
+  "gap": "tesseract not installed; image OCR unavailable — recorded as gap, not faked",
+  "rendered_page_image": "scpr-p8-08.png",
+  "note": "OCR adapter implemented (tesseract ara+eng); engine absent in this environment — declared, not faked"
+ }
+}

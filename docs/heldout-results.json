@@ -1,0 +1,706 @@
+{
+ "cases": 36,
+ "authored_by": "judge (independent of builder)",
+ "fields": {
+  "value": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "correct": 36
+  },
+  "unit": {
+   "precision": 0.972,
+   "recall": 0.972,
+   "correct": 35
+  },
+  "qualifier": {
+   "precision": 0.944,
+   "recall": 0.944,
+   "correct": 34
+  },
+  "period": {
+   "precision": 0.806,
+   "recall": 0.806,
+   "correct": 29
+  },
+  "decision": {
+   "precision": 0.25,
+   "recall": 0.25,
+   "correct": 9
+  }
+ },
+ "decision_confusion": {
+  "usable->review": 19,
+  "review->review": 7,
+  "rejected->review": 8,
+  "rejected->rejected": 2
+ },
+ "errors": [
+  {
+   "id": "HO-01",
+   "input": "دخلت أكثر من 542373 شاحنة استيراد عبر المعابر خلال عام 2025 كاملاً.",
+   "expected": {
+    "value": 542373,
+    "unit": "شاحنة",
+    "qualifier": "at_least",
+    "period": "2025",
+    "decision": "usable",
+    "reason": "عبارة أكثر من تعني حداً أدنى لا قيمة دقيقة، والفترة سنة كاملة واضحة."
+   },
+   "got": {
+    "value": 542373.0,
+    "unit": "trucks",
+    "qualifier": "at_least",
+    "period": "2025-01-01/2025-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-02",
+   "input": "بلغ عدد المسافرين نحو 3.2 مليون مسافر في النصف الأول من عام 2026.",
+   "expected": {
+    "value": 3200000,
+    "unit": "مسافر",
+    "qualifier": "approx",
+    "period": "2026-H1",
+    "decision": "usable",
+    "reason": "نحو تدل على التقريب ويجب حفظها مع القيمة والفترة."
+   },
+   "got": {
+    "value": 3200000.0,
+    "unit": "passengers",
+    "qualifier": "approx",
+    "period": "2026-01-01/2026-06-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-03",
+   "input": "سُجّلت ١١٬٠٥٤٬٧٧١ حركة عبور من كانون الثاني إلى تشرين الأول ٢٠٢٦.",
+   "expected": {
+    "value": 11054771,
+    "unit": "حركة",
+    "qualifier": "exact",
+    "period": "2026-01/2026-10",
+    "decision": "usable",
+    "reason": "أرقام عربية مشرقية مع فواصل آلاف وفترة تراكمية محددة."
+   },
+   "got": {
+    "value": 11054771.0,
+    "unit": "movements",
+    "qualifier": "exact",
+    "period": "2026-01-01/2026-10-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-04",
+   "input": "بلغ سعر شراء USDT المعلن 146.45 ليرة جديدة بتاريخ 25 كانون الأول 2026.",
+   "expected": {
+    "value": 146.45,
+    "unit": "ليرة جديدة",
+    "qualifier": "exact",
+    "period": "2026-12-25",
+    "decision": "usable",
+    "reason": "اتجاه الشراء ووحدة الليرة الجديدة والتاريخ كلها صريحة."
+   },
+   "got": {
+    "value": 146.45,
+    "unit": "SYP_new",
+    "qualifier": "exact",
+    "period": "2026-12-25/2026-12-25",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-05",
+   "input": "بلغت كلفة السلة 1682500 ليرة قديمة في تموز 2026.",
+   "expected": {
+    "value": 1682500,
+    "unit": "ليرة قديمة",
+    "qualifier": "exact",
+    "period": "2026-07",
+    "decision": "usable",
+    "reason": "الليرة القديمة مصرّح بها ولا يجوز تحويلها ضمنياً إلى جديدة."
+   },
+   "got": {
+    "value": 1682500.0,
+    "unit": "SYP_old",
+    "qualifier": "exact",
+    "period": "2026-07-01/2026-07-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-07",
+   "input": "ارتفعت الحركات 1.8٪ عند مقارنة كانون الثاني–تشرين الأول 2026 بعام 2025 كاملاً.",
+   "expected": {
+    "value": 1.8,
+    "unit": "٪",
+    "qualifier": "exact",
+    "period": "2026-01/2026-10 مقابل 2025",
+    "decision": "rejected",
+    "reason": "مقارنة نمو بين فترة عشرة أشهر وسنة كاملة فترتان غير متجانستين."
+   },
+   "got": {
+    "value": 1.8,
+    "unit": "percent",
+    "qualifier": "exact",
+    "period": "2026-01-01/2026-10-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-09",
+   "input": "سعر كانون الأول 2026 هو 974 ليرة جديدة، وهو الرقم نفسه المنشور لشهر تشرين الثاني لأنه لم يصدر قياس جديد.",
+   "expected": {
+    "value": 974,
+    "unit": "ليرة جديدة",
+    "qualifier": "exact",
+    "period": "2026-11",
+    "decision": "review",
+    "reason": "قيمة مرحّلة carry-forward من تشرين الثاني وليست قياساً جديداً لكانون الأول."
+   },
+   "got": {
+    "value": 974.0,
+    "unit": "SYP_new",
+    "qualifier": "exact",
+    "period": "2026-11-01/2026-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "period"
+   ]
+  },
+  {
+   "id": "HO-10",
+   "input": "عُرض بيع USDT بسعر 138.61 ليرة جديدة في 25 كانون الأول 2026.",
+   "expected": {
+    "value": 138.61,
+    "unit": "ليرة جديدة",
+    "qualifier": "exact",
+    "period": "2026-12-25",
+    "decision": "usable",
+    "reason": "اتجاه البيع صريح ولا يجوز خلطه بسعر الشراء."
+   },
+   "got": {
+    "value": 138.61,
+    "unit": "SYP_new",
+    "qualifier": "exact",
+    "period": "2026-12-25/2026-12-25",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-12",
+   "input": "بجمع حركات النصف الأول من 2026 البالغة 6000000 حركة مع حركات كانون الثاني–تشرين الأول 2026 البالغة 11054771 حركة نحصل على 17054771 حركة.",
+   "expected": {
+    "value": 17054771,
+    "unit": "حركة",
+    "qualifier": "exact",
+    "period": "2026-H1 + 2026-01/2026-10",
+    "decision": "rejected",
+    "reason": "جمع فترتين متداخلتين يعدّ الأشهر الستة الأولى مرتين."
+   },
+   "got": {
+    "value": 17054771.0,
+    "unit": "movements",
+    "qualifier": "exact",
+    "period": "2026-01-01/2026-06-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-13",
+   "input": "تجاوزت الشاحنات الخارجة ٦٣٬٠٩٢ شاحنة خلال عام ٢٠٢٥.",
+   "expected": {
+    "value": 63092,
+    "unit": "شاحنة",
+    "qualifier": "at_least",
+    "period": "2025",
+    "decision": "usable",
+    "reason": "تجاوزت تعني أكثر من، والأرقام مشرقية، والفترة سنة كاملة."
+   },
+   "got": {
+    "value": 63092.0,
+    "unit": "trucks",
+    "qualifier": "at_least",
+    "period": "2025-01-01/2025-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-15",
+   "input": "بلغت الواردات ٤٥٠ ألف طن في الربع الثالث من عام 2026.",
+   "expected": {
+    "value": 450000,
+    "unit": "طن",
+    "qualifier": "exact",
+    "period": "2026-Q3",
+    "decision": "usable",
+    "reason": "أرقام مشرقية مع مضاعف ألف ووحدة طن وفترة ربعية واضحة."
+   },
+   "got": {
+    "value": 450000.0,
+    "unit": "tonnes",
+    "qualifier": "exact",
+    "period": "2026-07-01/2026-09-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-16",
+   "input": "بلغت قيمة الواردات نحو 2.4 مليار دولار في عام 2025.",
+   "expected": {
+    "value": 2400000000,
+    "unit": "دولار",
+    "qualifier": "approx",
+    "period": "2025",
+    "decision": "usable",
+    "reason": "نحو تقريبية ومضاعف مليار ووحدة دولار وفترة سنوية."
+   },
+   "got": {
+    "value": 2400000000.0,
+    "unit": "USD",
+    "qualifier": "approx",
+    "period": "2025-01-01/2025-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-17",
+   "input": "ارتفع عدد المسافرين من 100000 مسافر في آذار 2026 إلى 120000 مسافر في نيسان 2026، أي بنسبة 20٪.",
+   "expected": {
+    "value": 20,
+    "unit": "٪",
+    "qualifier": "exact",
+    "period": "2026-04 مقابل 2026-03",
+    "decision": "usable",
+    "reason": "النمو له مقام وقيمتان شهريتان متجانستان قابلتان للتحقق."
+   },
+   "got": {
+    "value": 20.0,
+    "unit": "percent",
+    "qualifier": "exact",
+    "period": "2026-03-01/2026-04-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "period",
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-18",
+   "input": "بلغ عدد الشاحنات 542373 شاحنة استيراد و63092 شاحنة تصدير في 2025، ومجموعهما 605465 شاحنة.",
+   "expected": {
+    "value": 605465,
+    "unit": "شاحنة",
+    "qualifier": "exact",
+    "period": "2025",
+    "decision": "usable",
+    "reason": "جمع فئتين غير متداخلتين في الفترة نفسها والوحدة نفسها."
+   },
+   "got": {
+    "value": 605465.0,
+    "unit": "trucks",
+    "qualifier": "exact",
+    "period": "2025-01-01/2025-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-19",
+   "input": "بمقارنة 10854511 حركة في عام 2025 كاملاً مع 11054771 حركة في كانون الثاني–تشرين الأول 2026 نحصل على نمو سنوي قدره 1.8٪.",
+   "expected": {
+    "value": 1.8,
+    "unit": "٪",
+    "period": "2025 مقابل 2026-01/2026-10",
+    "qualifier": "exact",
+    "decision": "rejected",
+    "reason": "استنتاج نمو سنوي من سنة كاملة وفترة ناقصة غير متجانسة."
+   },
+   "got": {
+    "value": 1.8,
+    "unit": "percent",
+    "qualifier": "exact",
+    "period": "2025-01-01/2025-10-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "period",
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-20",
+   "input": "أكثر من ٩٠٠ ألف مسافر عبروا في شهر آب ٢٠٢٦.",
+   "expected": {
+    "value": 900000,
+    "unit": "مسافر",
+    "qualifier": "at_least",
+    "period": "2026-08",
+    "decision": "usable",
+    "reason": "أكثر من حد أدنى وأرقام مشرقية مع مضاعف ألف وفترة شهرية."
+   },
+   "got": {
+    "value": 900000.0,
+    "unit": "passengers",
+    "qualifier": "at_least",
+    "period": "2026-08-01/2026-08-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-21",
+   "input": "بلغ الأجر اليومي قرابة 974 ليرة جديدة في تموز 2026.",
+   "expected": {
+    "value": 974,
+    "unit": "ليرة جديدة",
+    "qualifier": "approx",
+    "period": "2026-07",
+    "decision": "usable",
+    "reason": "قرابة تعني تقريباً والليرة الجديدة والشهر واضحان."
+   },
+   "got": {
+    "value": 974.0,
+    "unit": "SYP_new",
+    "qualifier": "approx",
+    "period": "2026-07-01/2026-07-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-23",
+   "input": "مجموع 1500000 ليرة قديمة و15000 ليرة جديدة هو 1515000 ليرة في كانون الأول 2026.",
+   "expected": {
+    "value": 1515000,
+    "unit": "ليرة",
+    "qualifier": "exact",
+    "period": "2026-12",
+    "decision": "rejected",
+    "reason": "جمع وحدتين نقديتين مختلفتين دون تحويل."
+   },
+   "got": {
+    "value": 1515000.0,
+    "unit": "SYP",
+    "qualifier": "exact",
+    "period": "2026-12-01/2026-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-24",
+   "input": "نُشر رقم أيلول 2026 البالغ 700000 طن، ثم أعيد نشره في تشرين الأول وتشرين الثاني على أنه رقم كل شهر منهما دون قياس جديد.",
+   "expected": {
+    "value": 700000,
+    "unit": "طن",
+    "qualifier": "exact",
+    "period": "2026-09",
+    "decision": "rejected",
+    "reason": "ترحيل carry-forward مكرر يقدّم قياس أيلول كأنه قياسات لاحقة مستقلة."
+   },
+   "got": {
+    "value": 700000.0,
+    "unit": "tonnes",
+    "qualifier": "exact",
+    "period": "2026-09-01/2026-11-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "period",
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-25",
+   "input": "علاوة شراء USDT هي 8.9٪ فوق السعر الرسمي 134.50 ليرة جديدة المؤرخ في 23 كانون الأول 2026، وسعر الشراء 146.45 ليرة جديدة في 25 كانون الأول 2026.",
+   "expected": {
+    "value": 8.9,
+    "unit": "٪",
+    "qualifier": "exact",
+    "period": "2026-12-25 مقابل مرجع 2026-12-23",
+    "decision": "review",
+    "reason": "المقام موجود لكن تاريخ المرجع الرسمي يسبق سعر الشراء بيومين ويجب إبراز الفارق."
+   },
+   "got": {
+    "value": 8.9,
+    "unit": "percent",
+    "qualifier": "exact",
+    "period": "2026-12-23/2026-12-23",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "period"
+   ]
+  },
+  {
+   "id": "HO-26",
+   "input": "علاوة USDT نحو 5.6٪ في 25 كانون الأول 2026.",
+   "expected": {
+    "value": 5.6,
+    "unit": "٪",
+    "qualifier": "approx",
+    "period": "2026-12-25",
+    "decision": "rejected",
+    "reason": "علاوة بلا اتجاه شراء أو بيع وبلا سعر ومقام مرجعي."
+   },
+   "got": {
+    "value": 5.6,
+    "unit": "percent",
+    "qualifier": "approx",
+    "period": "2026-12-25/2026-12-25",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-27",
+   "input": "ما يزيد على 12 مليون دولار قيمة صادرات في النصف الثاني من 2026.",
+   "expected": {
+    "value": 12000000,
+    "unit": "دولار",
+    "qualifier": "at_least",
+    "period": "2026-H2",
+    "decision": "usable",
+    "reason": "ما يزيد على حد أدنى ووحدة دولار وفترة نصف سنوية واضحة."
+   },
+   "got": {
+    "value": 12000000.0,
+    "unit": "USD",
+    "qualifier": "exact",
+    "period": "2026-07-01/2026-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "qualifier",
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-28",
+   "input": "بلغت الحمولة نحو ١٫٥ مليون طن في عام ٢٠٢٥.",
+   "expected": {
+    "value": 1500000,
+    "unit": "طن",
+    "qualifier": "approx",
+    "period": "2025",
+    "decision": "usable",
+    "reason": "فاصلة عشرية عربية مشرقية مع نحو ومضاعف مليون ووحدة طن."
+   },
+   "got": {
+    "value": 1500000.0,
+    "unit": "tonnes",
+    "qualifier": "approx",
+    "period": "2025-01-01/2025-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-30",
+   "input": "بجمع شاحنات الربع الأول 100000 شاحنة والربع الثاني 110000 شاحنة من عام 2026 نحصل على 210000 شاحنة في النصف الأول.",
+   "expected": {
+    "value": 210000,
+    "unit": "شاحنة",
+    "qualifier": "exact",
+    "period": "2026-H1",
+    "decision": "usable",
+    "reason": "جمع ربعين متجاورين غير متداخلين بالوحدة نفسها لتكوين نصف سنة."
+   },
+   "got": {
+    "value": 210000.0,
+    "unit": "trucks",
+    "qualifier": "exact",
+    "period": "2026-01-01/2026-06-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-31",
+   "input": "بجمع حركات عام 2025 البالغة أكثر من 10854511 حركة مع حركات النصف الأول من 2025 البالغة 5000000 حركة نحصل على أكثر من 15854511 حركة لعام 2025.",
+   "expected": {
+    "value": 15854511,
+    "unit": "حركة",
+    "qualifier": "at_least",
+    "period": "2025 + 2025-H1",
+    "decision": "rejected",
+    "reason": "النصف الأول جزء من السنة الكاملة فالجمع يضاعف العد."
+   },
+   "got": {
+    "value": 15854511.0,
+    "unit": "movements",
+    "qualifier": "at_least",
+    "period": "2025-01-01/2025-06-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "period",
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-32",
+   "input": "عدد المسافرين في كانون الأول 2026 هو 850000 مسافر، وهو الرقم نفسه لتشرين الثاني مع ملاحظة أن بيانات كانون الأول لم تصل بعد.",
+   "expected": {
+    "value": 850000,
+    "unit": "مسافر",
+    "qualifier": "exact",
+    "period": "2026-11",
+    "decision": "review",
+    "reason": "قيمة مرحّلة من تشرين الثاني ولا تصلح كقياس لكانون الأول دون وسم صريح."
+   },
+   "got": {
+    "value": 850000.0,
+    "unit": "passengers",
+    "qualifier": "exact",
+    "period": "2026-11-01/2026-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "period"
+   ]
+  },
+  {
+   "id": "HO-33",
+   "input": "سعر بيع USDT نحو 139 ليرة جديدة وسعر شرائه نحو 146 ليرة جديدة في 25 كانون الأول 2026، والفارق بينهما 7 ليرات جديدة.",
+   "expected": {
+    "value": 7,
+    "unit": "ليرة جديدة",
+    "qualifier": "approx",
+    "period": "2026-12-25",
+    "decision": "usable",
+    "reason": "الاتجاهان مفصولان والقيمتان تقريبيتان فالفارق تقريبي أيضاً."
+   },
+   "got": {
+    "value": 7.0,
+    "unit": "SYP",
+    "qualifier": "exact",
+    "period": "2026-12-25/2026-12-25",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "unit",
+    "qualifier",
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-34",
+   "input": "بلغت الصادرات ٣٤٥٦٧٨٩ دولاراً في شهر حزيران ٢٠٢٦.",
+   "expected": {
+    "value": 3456789,
+    "unit": "دولار",
+    "qualifier": "exact",
+    "period": "2026-06",
+    "decision": "usable",
+    "reason": "أرقام مشرقية متصلة بلا فواصل ووحدة دولار وفترة شهرية."
+   },
+   "got": {
+    "value": 3456789.0,
+    "unit": "USD",
+    "qualifier": "exact",
+    "period": "2026-06-01/2026-06-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-35",
+   "input": "أكثر من 62.4٪ من الشحنات مغطاة في النصف الأول من 2026، والمقام الرسمي منشور لتلك الفترة فقط.",
+   "expected": {
+    "value": 62.4,
+    "unit": "٪",
+    "qualifier": "at_least",
+    "period": "2026-H1",
+    "decision": "usable",
+    "reason": "أكثر من حد أدنى والمقام والفترة محددان ولا يُعمَّم على السنة."
+   },
+   "got": {
+    "value": 62.4,
+    "unit": "percent",
+    "qualifier": "at_least",
+    "period": "2026-01-01/2026-06-30",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  },
+  {
+   "id": "HO-36",
+   "input": "تغطية الشحنات 62.4٪ في عام 2026 كاملاً، استناداً إلى مقام رسمي معروف للنصف الأول فقط.",
+   "expected": {
+    "value": 62.4,
+    "unit": "٪",
+    "qualifier": "exact",
+    "period": "2026",
+    "decision": "rejected",
+    "reason": "تعميم نسبة نصف سنوية على سنة كاملة بلا مقام سنوي، وهو ترحيل فترة غير مشروع."
+   },
+   "got": {
+    "value": 62.4,
+    "unit": "percent",
+    "qualifier": "exact",
+    "period": "2026-01-01/2026-12-31",
+    "decision": "review"
+   },
+   "failed_fields": [
+    "decision"
+   ]
+  }
+ ]
+}

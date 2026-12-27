@@ -1,0 +1,60 @@
+{
+ "attribution": "Sources: Kpler; UN Global Platform; IMF PortWatch (portwatch.imf.org)",
+ "source_url": "https://portwatch.imf.org",
+ "fetched_at": "2026-12-23T13:17:29.324460+00:00",
+ "date_min": "2019-01-01",
+ "date_max": "2026-12-18",
+ "total_portcalls": 3415,
+ "yearly_portcalls": {
+  "اللاذقية": {
+   "2019": 212.0,
+   "2020": 223.0,
+   "2021": 200.0,
+   "2022": 168.0,
+   "2023": 120.0,
+   "2024": 123.0,
+   "2025": 293.0,
+   "2026": 501.0
+  },
+  "طرطوس": {
+   "2019": 47.0,
+   "2020": 46.0,
+   "2021": 59.0,
+   "2022": 47.0,
+   "2023": 38.0,
+   "2024": 56.0,
+   "2025": 499.0,
+   "2026": 727.0
+  },
+  "بانياس": {
+   "2019": null,
+   "2020": null,
+   "2021": null,
+   "2022": null,
+   "2023": null,
+   "2024": 1.0,
+   "2025": 23.0,
+   "2026": 32.0
+  }
+ },
+ "gaps": [
+  {
+   "port": "بانياس",
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "reason": "no AIS-visible signal in PortWatch for these years; absence of signal is not zero ships — recorded as null/gap, no claim emitted"
+  }
+ ],
+ "partial_years": {
+  "2026": {
+   "period_start": "2026-01-01",
+   "period_end": "2026-12-18",
+   "note": "partial year through date_max (2026-12-18), not a full calendar year; do not growth-compare with full years"
+  }
+ }
+}

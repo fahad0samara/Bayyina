@@ -1,0 +1,72 @@
+[
+ {
+  "claim_id": "c31f56316b1ec653",
+  "label": "سلة الحد الأدنى للإنفاق حزيران 2026",
+  "decision": "accept_with_warning",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "June=July identical 16,825; carry-forward warning must print beside 17.3 workdays"
+ },
+ {
+  "claim_id": "09583cab25d16ab5",
+  "label": "سلة الحد الأدنى للإنفاق تموز 2026",
+  "decision": "accept_with_warning",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "June=July identical 16,825; carry-forward warning must print beside 17.3 workdays"
+ },
+ {
+  "claim_id": "37cfc73aa12cb178",
+  "label": "المكون الغذائي تموز 2026",
+  "decision": "accept_with_warning",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "June=July identical 16,825; carry-forward warning must print beside 17.3 workdays"
+ },
+ {
+  "claim_id": "c907ad5528523608",
+  "label": "food_basket_cost",
+  "decision": "accept_with_warning",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "June=July identical 16,825; carry-forward warning must print beside 17.3 workdays"
+ },
+ {
+  "claim_id": "a99b1885ed2a8ca1",
+  "label": "food_workdays",
+  "decision": "accept_with_warning",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "June=July identical 16,825; carry-forward warning must print beside 17.3 workdays"
+ },
+ {
+  "claim_id": "28d5420cea8d23fb",
+  "label": "usdt_p2p_buy_premium",
+  "decision": "reject",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "small advertised-offer sample; collect weeks before any reading"
+ },
+ {
+  "claim_id": "35f5230f12c06403",
+  "label": "usdt_p2p_buy_premium",
+  "decision": "reject",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "small advertised-offer sample; collect weeks before any reading"
+ },
+ {
+  "claim_id": "bbdbc2054c4407c6",
+  "label": "ais_visible_portcalls",
+  "decision": "accept_with_warning",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "AIS-visible only; Banias tanker coverage 0/381 must accompany any use"
+ },
+ {
+  "claim_id": "434da21089e04d41",
+  "label": "ais_visible_portcalls",
+  "decision": "accept_with_warning",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "AIS-visible only; Banias tanker coverage 0/381 must accompany any use"
+ },
+ {
+  "claim_id": "f69923eca042fa4a",
+  "label": "ais_visible_portcalls",
+  "decision": "accept_with_warning",
+  "reviewer": "bayyina-operator (agent, pending Fahad sign-off)",
+  "rationale": "AIS-visible only; Banias tanker coverage 0/381 must accompany any use"
+ }
+]
