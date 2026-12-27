@@ -1,0 +1,52 @@
+name: scheduled-collection
+# Weekly: PortWatch publishes Tuesdays; World Bank WDI updates periodically.
+on:
+  schedule:
+    - cron: "23 6 * * 3"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: scheduled-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: One live cycle (failure = gap row + red run, never zero)
+        id: collect
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python3 run.py collect
+      - name: Tests + held-out
+        if: always()
+        timeout-minutes: 5
+        run: |
+          python3 -m unittest discover -s tests
+          python3 eval/run_heldout.py
+      # Commit ONLY the derived counts/gaps summary the code writes.
+      # output/ledger.db is never committed (gitignored binary).
+      - name: Commit collection summary
+        if: always()
+        timeout-minutes: 5
+        run: |
+          git config user.name "bayyina-bot"
+          git config user.email "bayyina-bot@users.noreply.github.com"
+          git add docs/collection-summary.json
+          if git diff --cached --quiet; then
+            echo "summary unchanged; nothing to commit"
+          else
+            git commit -m "collection cycle $(date -u +%F)"
+            git push
+          fi
+      - name: Fail the run if collection failed (gap already committed above)
+        if: always() && steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::collection failed; gap recorded in docs/collection-summary.json"
+          exit 1
