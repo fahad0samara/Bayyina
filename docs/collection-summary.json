@@ -1,14 +1,14 @@
 {
  "schema": "bayyina-collection-summary/1",
- "generated_at": "2026-12-27T09:55:03+00:00",
+ "generated_at": "2026-12-30T14:29:16+00:00",
  "note": "derived counts/gaps only; ledger.db is never committed",
  "counts": {
-  "cycles": 9,
-  "cycles_ok": 8,
-  "cycles_failed": 1,
-  "gaps": 1,
-  "rows_seen": 248,
-  "rows_new": 124
+  "cycles": 11,
+  "cycles_ok": 9,
+  "cycles_failed": 2,
+  "gaps": 2,
+  "rows_seen": 268,
+  "rows_new": 144
  },
  "cycles": [
   {
@@ -82,6 +82,22 @@
    "rows_seen": 42,
    "rows_new": 42,
    "error": ""
+  },
+  {
+   "source": "worldbank",
+   "started_at": "2026-12-30T14:29:15+00:00",
+   "ok": true,
+   "rows_seen": 20,
+   "rows_new": 20,
+   "error": ""
+  },
+  {
+   "source": "portwatch",
+   "started_at": "2026-12-30T14:29:16+00:00",
+   "ok": false,
+   "rows_seen": 0,
+   "rows_new": 0,
+   "error": "RuntimeError"
   }
  ],
  "gaps": [
@@ -89,6 +105,11 @@
    "source": "worldbank",
    "detected_at": "2026-12-27T08:18:51+00:00",
    "reason": "ConnectionError"
+  },
+  {
+   "source": "portwatch",
+   "detected_at": "2026-12-30T14:29:16+00:00",
+   "reason": "RuntimeError"
   }
  ]
 }
